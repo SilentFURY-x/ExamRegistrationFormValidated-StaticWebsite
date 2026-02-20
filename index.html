@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exam Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Online Examination Registration</h2>
+        <form id="registrationForm">
+            <div class="input-group">
+                <label>Candidate Name</label>
+                <input type="text" id="candidateName">
+                <small class="error-msg" id="nameError">Please enter your name.</small>
+            </div>
+
+            <div class="input-group">
+                <label>Registration ID</label>
+                <input type="text" id="regId">
+                <small class="error-msg" id="regError">ID must be alphanumeric (e.g., EX123).</small>
+            </div>
+
+            <div class="row">
+                <div class="input-group">
+                    <label>Date of Birth</label>
+                    <input type="date" id="dob">
+                </div>
+                <div class="input-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <input type="radio" name="gender" value="Male"> Male
+                        <input type="radio" name="gender" value="Female"> Female
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Email ID</label>
+                <input type="email" id="email">
+                <small class="error-msg" id="emailError">Invalid email address.</small>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password">
+                <small class="error-msg" id="passError">Min. 8 characters required.</small>
+            </div>
+
+            <div class="input-group">
+                <label>Mobile Number</label>
+                <input type="text" id="mobile">
+                <small class="error-msg" id="mobileError">Enter a 10-digit number.</small>
+            </div>
+
+            <div class="input-group">
+                <label>Course Applied For</label>
+                <select id="course">
+                    <option value="">-- Select Course --</option>
+                    <option value="btech">B.Tech</option>
+                    <option value="mca">MCA</option>
+                    <option value="mba">MBA</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Exam Centers</label>
+                <div class="checkbox-group">
+                    <input type="checkbox" name="center" value="Zone A"> Zone A
+                    <input type="checkbox" name="center" value="Zone B"> Zone B
+                    <input type="checkbox" name="center" value="Zone C"> Zone C
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Address</label>
+                <textarea id="address" rows="3"></textarea>
+            </div>
+
+            <button type="submit">Submit Registration</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
